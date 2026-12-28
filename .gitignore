@@ -1,0 +1,13 @@
+__pycache__/
+.venv/
+*.npz
+*.npy
+*.parquet
+*.safetensors
+*.bin
+*.pt
+.env*
+fresh.json
+words.json
+/*.csv
+

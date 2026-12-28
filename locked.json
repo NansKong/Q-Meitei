@@ -1,0 +1,70 @@
+{
+  "original_linear": [
+    1,
+    10
+  ],
+  "original_poly": [
+    0.1,
+    10
+  ],
+  "original_rbf": [
+    0.03,
+    10
+  ],
+  "original_fourier": [
+    0.2,
+    10
+  ],
+  "original_product": [
+    0.2,
+    10
+  ],
+  "original_quantum": [
+    0.15,
+    10
+  ],
+  "original_fixed": [
+    1,
+    1
+  ],
+  "original_projected": [
+    0.3,
+    10
+  ],
+  "phonetic_linear": [
+    1,
+    10
+  ],
+  "phonetic_poly": [
+    0.1,
+    10
+  ],
+  "phonetic_rbf": [
+    0.03,
+    1
+  ],
+  "phonetic_fourier": [
+    0.2,
+    1
+  ],
+  "phonetic_product": [
+    0.2,
+    1
+  ],
+  "phonetic_quantum": [
+    0.15,
+    10
+  ],
+  "phonetic_fixed": [
+    1,
+    1
+  ],
+  "phonetic_projected": [
+    0.3,
+    1
+  ],
+  "phonetic_weighted": [
+    0.3,
+    10
+  ]
+}

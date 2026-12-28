@@ -1,0 +1,12 @@
+model,against,delta_pp,lower,upper
+original_quantum,original_fixed,3.1048,2.2043,4.0726
+phonetic_quantum,phonetic_fixed,2.4866,1.7204,3.293
+phonetic_quantum,original_quantum,2.4731,1.6532,3.3199
+phonetic_quantum,pilot_quantum,9.5968,8.4405,10.793
+phonetic_quantum,phonetic_linear,0.1478,-0.1482,0.4704
+phonetic_quantum,phonetic_rbf,0.2016,-0.0538,0.4973
+phonetic_quantum,phonetic_poly,0.1478,-0.0941,0.4301
+phonetic_quantum,phonetic_fourier,0.2151,-0.0403,0.4973
+phonetic_quantum,phonetic_product,0.3226,-0.0403,0.6989
+phonetic_quantum,phonetic_weighted,0.2554,0.0269,0.5376
+phonetic_quantum,phonetic_projected,0.3629,0.0538,0.6989
